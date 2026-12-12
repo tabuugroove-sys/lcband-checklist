@@ -110,7 +110,8 @@ For agents that do not read Russian: tasks are in Russian. Mark a task done by c
 
 Кто может сделать: бот с правом записи в репозиторий сайта; текст соглашения в S5S-05 утверждает владелец.
 
-- [ ] **S5S-01** Добавить `uploadDate` в разметку VideoObject: сейчас его нет ни на одной из трёх страниц `/watch/`.
+- [x] **S5S-01** Добавить `uploadDate` в разметку VideoObject: сейчас его нет ни на одной из трёх страниц `/watch/`.
+  - 2026-12-12 · Чувак · На всех шести действующих страницах просмотра (три ролика, RU/EN) проверен `uploadDate` в `VideoObject`; значения совпадают с датами из [источника](https://github.com/tabuugroove-sys/lcband-site/blob/8e41e0a8169c59b9f8532d8773670edaebe7b1f1/src/_data/watchVideos.js). Новых правок сайта не потребовалось.
 - [ ] **S5S-02** Добавить на страницы `/watch/` теги Open Graph для видео: `og:video`, `og:type`, `video:duration`, `ya:ovs:upload_date`. Справка Яндекса описывает Open Graph и атрибуты Schema.org, а у тебя разметка в JSON-LD.
 - [ ] **S5S-03** Сделать страницу `/watch/` на каждый ролик. Сейчас их три, а в `video-sitemap.xml` 34 записи на 18 страницах; на странице ретро-программы их семь.
 - [x] **S5S-04** Проставить длительность у всех роликов в `video-sitemap.xml`: она есть у 10 из 34.
